@@ -58,4 +58,5 @@ Charts and `summary.txt` appear in `outputs/`.
 Python (pandas, NumPy, Matplotlib), SQL (PostgreSQL-style).
 
 ## About me
-**[Your Name]** | [LinkedIn] | [Email]
+**Arpit Mani Tripathi** | www.linkedin.com/in/arpit-tripathi-280740289
+| arpitmani1234@gmail.com
